@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">HelloCampus</string>
+    <string name="student_id">ID: 24104420</string>
+    <string name="student_name">Vera Marie Therese Orbello</string>
+    <string name="bs_computer_science">BS Computer Science</string>
+    <string name="show_chairwoman">Show Chairwoman</string>
+</resources>
